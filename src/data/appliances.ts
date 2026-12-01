@@ -470,7 +470,7 @@ export const APPLIANCES: Appliance[] = [
     iconName: "Droplets",
     description:
       "50–100 gallon freshwater or saltwater reef tank (150W submersible heater cycling ~40% + 30W continuous filter/wavemaker/air pump).",
-    seoTitle: "Rechargeable Aquarium Filter Options (2026): Battery Backup Guide",
+    seoTitle: "Best Rechargeable Aquarium Filter Options (2026): Battery & USB",
     seoSubtitle:
       "Battery air pumps, USB-powered filters and backup power stations compared by estimated runtime, so your tank keeps circulating when the power goes out.",
     metaDescriptionOverride:

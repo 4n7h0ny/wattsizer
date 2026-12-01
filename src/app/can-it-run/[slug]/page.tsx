@@ -150,6 +150,29 @@ export default function ApplianceRuntimePage({ params }: PageProps) {
         Back to All Appliance Sizing Guides
       </Link>
 
+      {/* Pages whose searchers want a product type get the buyer guide first */}
+      {appliance.buyerGuide && (
+        <>
+          <h1 className="text-2xl sm:text-4xl font-black text-white">{appliance.seoTitle}</h1>
+          <p className="mt-3 max-w-3xl text-sm sm:text-base text-slate-300 leading-relaxed">
+            {appliance.seoSubtitle}
+          </p>
+          <BuyerGuideSection guide={appliance.buyerGuide} />
+          {appliance.id === "aquarium-heater-filter" && (
+            <p className="mt-6 rounded-2xl border border-sky-500/30 bg-sky-950/30 p-4 text-sm text-slate-200">
+              Setting up a new tank? Our sister site{" "}
+              <a href="https://tankstarter.com" className="font-bold text-sky-300 underline">
+                TankStarter
+              </a>{" "}
+              checks which fish fit your tank and sizes the heater, filter and supplies for it.
+            </p>
+          )}
+          <h2 className="mt-14 mb-4 text-2xl font-black text-white">
+            Backing Up a Whole Tank With a Power Station
+          </h2>
+        </>
+      )}
+
       {/* SEO Hero & Wattage Telemetry */}
       <div className="rounded-3xl border border-slate-800 bg-gradient-to-b from-slate-900/90 to-slate-950 p-6 sm:p-10">
         <div className="inline-flex items-center gap-2 rounded-full bg-amber-500/10 border border-amber-500/30 px-3 py-1 text-xs font-bold text-amber-300">
@@ -157,12 +180,20 @@ export default function ApplianceRuntimePage({ params }: PageProps) {
           <span>{appliance.category} • Estimated Runtimes</span>
         </div>
 
-        <h1 className="mt-3 text-2xl sm:text-4xl font-black text-white">
-          {appliance.seoTitle}
-        </h1>
-        <p className="mt-3 max-w-3xl text-sm sm:text-base text-slate-300 leading-relaxed">
-          {appliance.seoSubtitle}
-        </p>
+        {appliance.buyerGuide ? (
+          <h3 className="mt-3 text-xl sm:text-2xl font-black text-white">
+            Power needs for {applianceNoun(appliance)}
+          </h3>
+        ) : (
+          <>
+            <h1 className="mt-3 text-2xl sm:text-4xl font-black text-white">
+              {appliance.seoTitle}
+            </h1>
+            <p className="mt-3 max-w-3xl text-sm sm:text-base text-slate-300 leading-relaxed">
+              {appliance.seoSubtitle}
+            </p>
+          </>
+        )}
 
         {/* 4 key metrics for this appliance */}
         <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -234,8 +265,6 @@ export default function ApplianceRuntimePage({ params }: PageProps) {
           </div>
         </div>
       </div>
-
-      {appliance.buyerGuide && <BuyerGuideSection guide={appliance.buyerGuide} />}
 
       {/* Top 3 Recommended Power Stations for This Appliance */}
       <section className="mt-12">

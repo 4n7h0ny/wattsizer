@@ -69,7 +69,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
     : "No";
 
   return {
-    title: pageTitle(`Can the ${station.name} Run a ${appliance.shortName}? ${answerSnippet}`),
+    title: pageTitle(`Can the ${station.shortName} Run a ${appliance.shortName}? ${answerSnippet}`),
     alternates: { canonical: `/runtime/${params.comboSlug}` },
     description: metaDescription(`Estimated runtime for a ${appliance.name} (${appliance.runningWatts}W running / ${appliance.surgeWatts}W surge) on the ${station.name} (${station.capacityWh}Wh LiFePO4), based on manufacturer specs.`),
     // Only high-demand pairings are indexed; the rest stay live for visitors.
