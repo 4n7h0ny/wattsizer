@@ -106,14 +106,6 @@ export default function Footer() {
                 </li>
               ))}
               <li>
-                <Link
-                  href="/runtime"
-                  className="font-semibold text-amber-400 hover:underline"
-                >
-                  Model × Appliance Runtime Matrix →
-                </Link>
-              </li>
-              <li>
                 <Link href="/how-we-calculate" className="hover:text-amber-400">
                   How We Calculate Runtimes
                 </Link>

@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import { pageTitle } from "@/lib/seo";
 import { POWER_STATIONS } from "@/data/powerStations";
-import { APPLIANCES, TOP_COMBO_APPLIANCES } from "@/data/appliances";
+import { APPLIANCES } from "@/data/appliances";
 import { calculateApplianceRuntime } from "@/lib/calculator";
 import PowerStationCard from "@/components/PowerStationCard";
 import { getAmazonBundleUrl, getAmazonProductUrl } from "@/config/affiliate";
@@ -206,7 +206,6 @@ export default function StationReviewPage({ params }: PageProps) {
             <tbody className="divide-y divide-slate-800/70">
               {APPLIANCES.map((app) => {
                 const rt = calculateApplianceRuntime(station, app);
-                const hasDedicatedCombo = Boolean(app.isTopComboTarget);
                 return (
                   <tr key={app.id} className="hover:bg-slate-800/40 transition">
                     <td className="py-3.5 px-4 font-bold text-white">
@@ -231,14 +230,10 @@ export default function StationReviewPage({ params }: PageProps) {
                     </td>
                     <td className="py-3.5 px-4 text-right">
                       <Link
-                        href={
-                          hasDedicatedCombo
-                            ? `/runtime/${station.slug}-for-${app.slug}`
-                            : `/can-it-run/${app.slug}`
-                        }
+                        href={`/can-it-run/${app.slug}`}
                         className="text-xs font-bold text-amber-400 hover:underline"
                       >
-                        Math Breakdown →
+                        {app.shortName} Guide →
                       </Link>
                     </td>
                   </tr>

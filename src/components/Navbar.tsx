@@ -38,12 +38,6 @@ export default function Navbar() {
             Appliance Guides
           </Link>
           <Link
-            href="/runtime"
-            className="hover:text-amber-400 transition"
-          >
-            Runtime Matrix
-          </Link>
-          <Link
             href="/compare"
             className="hover:text-amber-400 transition"
           >

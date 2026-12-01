@@ -26,8 +26,6 @@ export interface Appliance {
   seoSubtitle: string;
   buyingTip: string;
   commonMistake: string;
-  /** Whether to generate dedicated /runtime/[station]-for-[appliance] pages */
-  isTopComboTarget?: boolean;
   /** Replaces the generated meta description when the page targets a specific search. */
   metaDescriptionOverride?: string;
   /** Extra section for pages whose searchers want a specific kind of product. */
@@ -82,7 +80,6 @@ export const APPLIANCES: Appliance[] = [
     dutyCycle: 0.38,
     defaultHoursPerDay: 24,
     iconName: "Refrigerator",
-    isTopComboTarget: true,
     description:
       "Modern full-size kitchen fridge/freezer combo. Compressor cycles on ~38% of the time (~61W average hourly draw, 160W active compressor draw, 650W startup surge).",
     seoTitle: "What Size Portable Power Station Runs a Refrigerator?",
@@ -104,7 +101,6 @@ export const APPLIANCES: Appliance[] = [
     dutyCycle: 0.32,
     defaultHoursPerDay: 24,
     iconName: "Snowflake",
-    isTopComboTarget: true,
     description:
       "Garage or basement chest freezer. Thick insulation means the compressor only runs ~32% of the time (~38W effective hourly draw).",
     seoTitle: "Best Portable Power Station for a Chest Freezer (Blackout Guide)",
@@ -126,7 +122,6 @@ export const APPLIANCES: Appliance[] = [
     dutyCycle: 1.0,
     defaultHoursPerDay: 8,
     iconName: "HeartPulse",
-    isTopComboTarget: true,
     description:
       "ResMed AirSense 10/11 or Philips CPAP running overnight. Uses ~45W with humidifier/heated tubing on, or just 15W–20W with humidifier off on 12V DC.",
     seoTitle: "Best Portable Power Station for a CPAP Machine (2026 Runtime Chart)",
@@ -148,7 +143,6 @@ export const APPLIANCES: Appliance[] = [
     dutyCycle: 0.15,
     defaultHoursPerDay: 12,
     iconName: "Droplets",
-    isTopComboTarget: true,
     description:
       "Standard 1/3 HP residential sump pump. High 1,800W motor startup surge, but only runs intermittently when the float switch triggers (~15% duty cycle during storms).",
     seoTitle: "What Size Portable Power Station Runs a Basement Sump Pump?",
@@ -170,7 +164,6 @@ export const APPLIANCES: Appliance[] = [
     dutyCycle: 0.85,
     defaultHoursPerDay: 12,
     iconName: "Flame",
-    isTopComboTarget: true,
     description:
       "Harman, Quadra-Fire, or ComfortBilt pellet stove. Pulls ~400W–450W for 10 minutes during startup ignition, then settles to ~135W continuous for the convection fan and auger.",
     seoTitle: "Best Portable Power Station for a Pellet Stove (Winter Blackout Guide)",
@@ -192,7 +185,6 @@ export const APPLIANCES: Appliance[] = [
     dutyCycle: 0.4,
     defaultHoursPerDay: 16,
     iconName: "ThermometerSun",
-    isTopComboTarget: true,
     description:
       "Central natural gas or propane forced-air furnace. Even though gas creates the heat, the 120V blower fan & igniter need ~550W (cycling ~40% of the time) to heat your house!",
     seoTitle: "What Size Portable Power Station Runs a Gas Furnace in a Blackout?",
@@ -214,7 +206,6 @@ export const APPLIANCES: Appliance[] = [
     dutyCycle: 1.0,
     defaultHoursPerDay: 10,
     iconName: "Wifi",
-    isTopComboTarget: true,
     description:
       "Standard Starlink Gen 2 / Gen 3 terminal & router (snow melt off). Averages 55W–75W continuous draw while working remotely or streaming.",
     seoTitle: "Best Portable Power Station for Starlink (Off-Grid & Outage Guide)",
@@ -236,7 +227,6 @@ export const APPLIANCES: Appliance[] = [
     dutyCycle: 0.35,
     defaultHoursPerDay: 24,
     iconName: "Compass",
-    isTopComboTarget: true,
     description:
       "12V compressor cooler (ICECO, BougeRV, Dometic). Runs directly off the 12V car socket port at ~16W average hourly draw.",
     seoTitle: "Best Portable Power Station for a 12V Car Fridge & Overlanding",
@@ -642,10 +632,6 @@ export function withArticle(phrase: string): string {
 export function applianceNoun(app: Appliance): string {
   return APPLIANCE_NOUNS[app.id] ?? `a ${app.shortName.toLowerCase()}`;
 }
-
-export const TOP_COMBO_APPLIANCES = APPLIANCES.filter(
-  (a) => a.isTopComboTarget
-);
 
 export const SCENARIO_PRESETS: ScenarioPreset[] = [
   {

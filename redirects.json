@@ -1,0 +1,1507 @@
+[
+ {
+  "source": "/runtime",
+  "destination": "/can-it-run",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-300-plus-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-river-2-pro-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-1000-v2-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-ac180-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-3-plus-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-c1000-gen-2-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/bluetti-elite-100-v2-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-2-max-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/anker-solix-f2000-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/jackery-explorer-2000-plus-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-refrigerator",
+  "destination": "/can-it-run/refrigerator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-chest-freezer",
+  "destination": "/can-it-run/chest-freezer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-cpap-machine",
+  "destination": "/can-it-run/cpap-machine",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-sump-pump",
+  "destination": "/can-it-run/sump-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-pellet-stove",
+  "destination": "/can-it-run/pellet-stove",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-gas-furnace-blower",
+  "destination": "/can-it-run/gas-furnace-blower",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-starlink",
+  "destination": "/can-it-run/starlink",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-portable-car-fridge",
+  "destination": "/can-it-run/portable-car-fridge",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-wifi-router",
+  "destination": "/can-it-run/wifi-router",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-microwave",
+  "destination": "/can-it-run/microwave",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-coffee-maker",
+  "destination": "/can-it-run/coffee-maker",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-electric-blanket",
+  "destination": "/can-it-run/electric-blanket",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-well-pump",
+  "destination": "/can-it-run/well-pump",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-space-heater",
+  "destination": "/can-it-run/space-heater",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-window-ac",
+  "destination": "/can-it-run/window-ac",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-oxygen-concentrator",
+  "destination": "/can-it-run/oxygen-concentrator",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-air-fryer",
+  "destination": "/can-it-run/air-fryer",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-portable-induction-cooktop",
+  "destination": "/can-it-run/portable-induction-cooktop",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-aquarium-heater-filter",
+  "destination": "/can-it-run/aquarium-heater-filter",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-garage-door-opener",
+  "destination": "/can-it-run/garage-door-opener",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-laptop-workstation",
+  "destination": "/can-it-run/laptop-workstation",
+  "permanent": true
+ },
+ {
+  "source": "/runtime/ecoflow-delta-pro-for-led-lights-phones",
+  "destination": "/can-it-run/led-lights-phones",
+  "permanent": true
+ },
+ {
+  "source": "/compare/bluetti-elite-100-v2-vs-bluetti-ac180",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/anker-solix-c1000-vs-bluetti-ac180",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/ecoflow-delta-2-max-vs-anker-solix-f2000",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/ecoflow-delta-2-vs-anker-solix-c1000",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/jackery-2000-plus-vs-ecoflow-delta-pro",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/jackery-1000-v2-vs-anker-solix-c1000",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/ecoflow-delta-2-vs-bluetti-ac180",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/jackery-1000-v2-vs-bluetti-ac180",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/jackery-300-plus-vs-ecoflow-river-2-pro",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/ecoflow-delta-2-max-vs-jackery-2000-plus",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/anker-solix-f2000-vs-jackery-2000-plus",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/ecoflow-delta-2-max-vs-ecoflow-delta-pro",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/anker-solix-c1000-vs-anker-solix-f2000",
+  "destination": "/compare",
+  "permanent": true
+ },
+ {
+  "source": "/compare/jackery-1000-v2-vs-jackery-2000-plus",
+  "destination": "/compare",
+  "permanent": true
+ }
+]
