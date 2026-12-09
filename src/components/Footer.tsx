@@ -110,6 +110,11 @@ export default function Footer() {
                   How We Calculate Runtimes
                 </Link>
               </li>
+              <li>
+                <a href="https://tankstarter.com" className="hover:text-amber-400">
+                  TankStarter: aquarium stocking calculator (sister site)
+                </a>
+              </li>
             </ul>
           </div>
         </div>
