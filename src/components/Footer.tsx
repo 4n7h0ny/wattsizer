@@ -134,6 +134,9 @@ export default function Footer() {
             <Link href="/how-we-calculate" className="hover:text-slate-300">
               How We Calculate
             </Link>
+            <Link href="/privacy" className="hover:text-slate-300">
+              Privacy
+            </Link>
           </div>
         </div>
       </div>
