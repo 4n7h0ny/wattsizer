@@ -30,7 +30,9 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const station = POWER_STATIONS.find((s) => s.slug === params.slug);
   if (!station) return {};
   return {
-    title: pageTitle(`${station.name} Specs & Runtime Estimates`),
+    title: pageTitle(
+      `${station.name} Specs: ${station.capacityWh}Wh, ${station.continuousWatts.toLocaleString("en-US")}W, ${station.weightLbs} lbs`
+    ),
     alternates: { canonical: `/reviews/${station.slug}` },
     description: `${station.name} specs: ${station.capacityWh}Wh LiFePO4, ${station.continuousWatts}W output (${station.surgeWatts}W surge), ${station.solarInputMaxWatts}W solar input, ${station.weightLbs} lbs. Plus estimated runtimes for ${APPLIANCES.length} appliances.`,
   };

@@ -250,7 +250,9 @@ export const APPLIANCES: Appliance[] = [
     iconName: "Router",
     description:
       "Standard ISP gateway or cable modem + mesh Wi-Fi router. Keeps fiber/cable internet live when your neighborhood loses electrical power.",
-    seoTitle: "Best Battery Backup & Power Station for Wi-Fi Routers (All-Day Internet)",
+    seoTitle: "Energy-Efficient Modem & Router: Watts, Cost & Battery Backup",
+    metaDescriptionOverride:
+      "A cable or fiber modem plus Wi-Fi router uses about 15-25W, about $3 a month in electricity. See the watts, amps and cost, and how long a battery keeps your internet up.",
     seoSubtitle:
       "Why standard $60 UPS bricks die in 90 minutes—and how a LiFePO4 portable power station keeps your home Wi-Fi online for 24 to 72 hours.",
     buyingTip:
@@ -418,13 +420,25 @@ export const APPLIANCES: Appliance[] = [
     iconName: "Flame",
     description:
       "Ninja, Cosori, or Breville air fryer / convection toaster oven. High 1,500W draw while cooking, but cooks meals in just 15–20 minutes (~425Wh per meal).",
-    seoTitle: "Can a Portable Power Station Run an Air Fryer or Toaster Oven?",
+    seoTitle: "Can a Power Bank or Portable Charger Run an Air Fryer?",
+    metaDescriptionOverride:
+      "No: a USB power bank tops out near 100-250W and an air fryer pulls about 1,500W. You need a power station rated 1,800W+. Estimated cooking time per model.",
     seoSubtitle:
       "Cook hot meals without propane or open flames during a blackout. See which 1,800W+ LiFePO4 power stations handle air fryers easily.",
     buyingTip:
       "An air fryer is actually one of the most efficient ways to cook on battery power because it preheats in 2 minutes and cooks in 15 minutes (~380Wh total). Just make sure your power station has at least an 1,800W continuous AC inverter (EcoFlow DELTA 2, Anker SOLIX C1000, or BLUETTI AC180).",
     commonMistake:
       "Plugging both a coffee maker (1,200W) and an air fryer (1,500W) into a 1,800W power station at the exact same time—run high-wattage kitchen appliances one at a time!",
+    extraFaqs: [
+      {
+        q: "Can a power bank or portable charger run an air fryer?",
+        a: "No. USB power banks and phone chargers put out roughly 20-250W through USB-C, and most have no AC outlet at all. An air fryer draws about 1,500W, six times more than the biggest power bank. You need a portable power station with an AC inverter rated around 1,800W continuous or higher.",
+      },
+      {
+        q: "Air fryer vs. power bank: what's the difference in battery size?",
+        a: "A large power bank holds about 100Wh (the airline carry-on limit). One 15-minute air fryer session uses roughly 380Wh, so even a full power bank couldn't cover a quarter of it, and it can't deliver the wattage anyway. A 1,000Wh power station handles two to three sessions.",
+      },
+    ],
   },
   {
     id: "portable-induction-cooktop",
@@ -460,11 +474,11 @@ export const APPLIANCES: Appliance[] = [
     iconName: "Droplets",
     description:
       "50–100 gallon freshwater or saltwater reef tank (150W submersible heater cycling ~40% + 30W continuous filter/wavemaker/air pump).",
-    seoTitle: "Best Rechargeable Aquarium Filter Options (2026): Battery & USB",
+    seoTitle: `Best Rechargeable & Cordless Aquarium Filters (${new Date().getFullYear()})`,
     seoSubtitle:
       "Battery air pumps, USB-powered filters and backup power stations compared by estimated runtime, so your tank keeps circulating when the power goes out.",
     metaDescriptionOverride:
-      "Rechargeable and battery-powered aquarium filter options compared: battery air pumps, USB filters on a power bank, and power stations, with estimated runtimes.",
+      "Cordless and rechargeable aquarium filter options compared: battery air pumps, USB sponge filters on a power bank, and power stations, with estimated runtimes.",
     buyingTip:
       "Circulation matters more than heat in the first hours of an outage: in a heavily stocked tank, oxygen can run low within a few hours once the filter stops. A battery air pump covers that cheaply. To also run a heater or canister filter, use a power station with UPS mode so the tank keeps running even if the power fails while you're away.",
     buyerGuide: {
